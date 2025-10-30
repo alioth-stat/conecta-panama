@@ -1,6 +1,12 @@
 # Conecta Panamá - MVP Web
 
-Sitio web oficial del proyecto Conecta Panamá, una Super-App Nacional diseñada para transformar la educación y la economía local en Panamá.
+<div align="center">
+  <img src="public/assets/logo.jpg" alt="Conecta Panamá" width="200"/>
+
+  **Sitio web oficial del proyecto Conecta Panamá**
+
+  Una Super-App Nacional diseñada para transformar la educación y la economía local en Panamá
+</div>
 
 ---
 
@@ -23,6 +29,9 @@ Conecta Panamá es una plataforma digital integral que conecta a los ciudadanos 
 - Impulso al comercio comunitario
 
 ### Asistente IA Connie
+
+<img src="public/assets/connie-hablando.jpg" alt="Connie - Asistente IA" width="150" align="right"/>
+
 - Asistente de inteligencia artificial
 - Recomendaciones personalizadas
 - Búsqueda inteligente de cursos y eventos
