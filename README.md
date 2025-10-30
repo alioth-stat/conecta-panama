@@ -2,6 +2,8 @@
 
 Sitio web oficial del proyecto Conecta Panamá, una Super-App Nacional diseñada para transformar la educación y la economía local en Panamá.
 
+---
+
 ## Descripción
 
 Conecta Panamá es una plataforma digital integral que conecta a los ciudadanos panameños con oportunidades educativas, información verificada y servicios esenciales. Este repositorio contiene el código del sitio web MVP desarrollado para el Hackathon - Innovación y Tecnología al Servicio de Panamá.
