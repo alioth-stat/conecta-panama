@@ -1,192 +1,129 @@
-# 🚀 Guía para Compartir el Proyecto Conecta Panamá
+# Guía para Compartir el Proyecto Conecta Panamá
 
-Esta guía te ayudará a compartir este proyecto con tus compañeros de equipo.
+Esta guía explica cómo compartir este proyecto con otros miembros del equipo.
 
 ---
 
-## Opción 1: Subir a GitHub (RECOMENDADO) 🌟
+## Método 1: GitHub (Recomendado)
 
-### Paso 1: Configurar Git (Solo la primera vez)
+### Configuración Inicial de Git
 
-Abre PowerShell y ejecuta estos comandos (reemplaza con tu información):
+Si es la primera vez que usas Git, configura tu identidad:
 
 ```bash
 git config --global user.name "Tu Nombre"
 git config --global user.email "tu.email@ejemplo.com"
 ```
 
-**Ejemplo:**
-```bash
-git config --global user.name "Martín Bundy"
-git config --global user.email "martin.bundy@itse.edu.pa"
-```
+### Clonar el Repositorio
 
-### Paso 2: Crear Repositorio en GitHub
-
-1. Ve a [github.com](https://github.com) e inicia sesión
-2. Haz clic en el botón **"+"** (arriba a la derecha) → **"New repository"**
-3. Configura el repositorio:
-   - **Repository name:** `conecta-panama-mvp-web`
-   - **Description:** `Sitio web MVP de Conecta Panamá - Equipo DeltaWaves - Hackathon MUPA 2025`
-   - **Visibility:** Público o Privado (según prefieras)
-   - **NO** marques "Add README" (ya tienes uno)
-4. Haz clic en **"Create repository"**
-
-### Paso 3: Conectar y Subir el Proyecto
-
-Copia los comandos que GitHub te muestra y ejecútalos en PowerShell dentro de la carpeta del proyecto:
+Los miembros del equipo pueden clonar el repositorio usando:
 
 ```bash
-# Navega a la carpeta del proyecto
-cd "C:\Users\mbund\Escritorio\Conecta Panama\MVP Web Claude"
-
-# Crea el commit inicial
-git add .
-git commit -m "Initial commit - Conecta Panamá MVP Website - Equipo DeltaWaves"
-
-# Conecta con GitHub (reemplaza con TU URL)
-git remote add origin https://github.com/TU-USUARIO/conecta-panama-mvp-web.git
-
-# Sube el código
-git branch -M main
-git push -u origin main
+git clone https://github.com/EiTinchoZ/conecta-panama-mvp-web.git
+cd conecta-panama-mvp-web
+npm install
+npm run dev
 ```
 
-### Paso 4: Compartir con tu Equipo
+### Añadir Colaboradores
 
-Comparte el link del repositorio con tus compañeros:
-```
-https://github.com/TU-USUARIO/conecta-panama-mvp-web
-```
+1. Ve a la configuración del repositorio en GitHub
+2. Navega a Settings > Collaborators
+3. Invita a los miembros del equipo por su nombre de usuario o email
+4. Los colaboradores recibirán una invitación por correo
 
 ---
 
-## Opción 2: Compartir por Carpeta Comprimida 📦
+## Método 2: Archivo Comprimido
 
-Si no quieres usar GitHub inmediatamente, puedes compartir una carpeta ZIP:
+### Crear el Archivo ZIP
 
-### Paso 1: Crear el ZIP
+Para compartir el proyecto sin usar Git:
 
-1. **Cierra el servidor** si está corriendo (Ctrl + C en la terminal)
-2. Abre PowerShell en la carpeta del proyecto:
-
-```bash
-cd "C:\Users\mbund\Escritorio\Conecta Panama"
-```
-
-3. Crea el archivo comprimido:
+1. Cierra el servidor de desarrollo si está ejecutándose
+2. Abre PowerShell en la carpeta padre del proyecto
+3. Ejecuta:
 
 ```bash
 Compress-Archive -Path "MVP Web Claude" -DestinationPath "ConectaPanama-MVP-Web.zip"
 ```
 
-### Paso 2: Compartir el ZIP
+### Compartir el ZIP
 
-Comparte el archivo `ConectaPanama-MVP-Web.zip` por:
+Comparte el archivo resultante a través de:
 - Google Drive
 - OneDrive
-- Email (si no es muy pesado)
+- Email
 - USB
 
-### ⚠️ IMPORTANTE: Qué NO incluir
-
-Cuando compartas, **NO incluyas** estas carpetas (son muy pesadas):
-- ❌ `node_modules/` (se instala con `npm install`)
-- ❌ `dist/` (se genera con `npm run build`)
+**Importante:** El archivo ZIP NO debe incluir las carpetas `node_modules` ni `dist` (son generadas automáticamente).
 
 ---
 
-## 📥 Cómo Descargar y Usar (Para tus compañeros)
+## Uso para Nuevos Miembros
 
-### Si usaron GitHub:
+### Desde GitHub
 
 ```bash
-# 1. Clonar el repositorio
-git clone https://github.com/TU-USUARIO/conecta-panama-mvp-web.git
-
-# 2. Entrar a la carpeta
+git clone https://github.com/EiTinchoZ/conecta-panama-mvp-web.git
 cd conecta-panama-mvp-web
-
-# 3. Instalar dependencias
 npm install
-
-# 4. Ejecutar en desarrollo
 npm run dev
 ```
 
-### Si usaron ZIP:
+### Desde ZIP
 
-1. Descomprimir el archivo ZIP
-2. Abrir PowerShell en la carpeta descomprimida
+1. Descomprimir el archivo
+2. Abrir terminal en la carpeta descomprimida
 3. Ejecutar:
 
 ```bash
-# Instalar dependencias
 npm install
-
-# Ejecutar en desarrollo
 npm run dev
 ```
 
 ---
 
-## 🛠️ Comandos Útiles para el Equipo
+## Comandos Útiles
 
 ### Desarrollo
+
 ```bash
-npm run dev          # Ejecutar servidor de desarrollo (http://localhost:5173)
+npm run dev          # Servidor de desarrollo
 npm run build        # Compilar para producción
-npm run preview      # Vista previa del build de producción
+npm run preview      # Vista previa del build
 ```
 
-### Git (Trabajo en Equipo)
+### Control de Versiones (Git)
 
 ```bash
-# Descargar cambios del equipo
-git pull
+git status           # Ver estado de archivos
+git pull             # Descargar cambios del equipo
+git add .            # Preparar cambios
+git commit -m "mensaje"  # Guardar cambios
+git push             # Subir cambios
+```
 
-# Ver cambios locales
-git status
+### Trabajo con Ramas
 
-# Guardar cambios
-git add .
-git commit -m "Descripción de los cambios"
-git push
-
-# Crear una rama nueva (para trabajar en features)
-git checkout -b nombre-de-tu-rama
-
-# Volver a la rama principal
-git checkout main
+```bash
+git checkout -b nueva-rama     # Crear nueva rama
+git checkout main              # Volver a rama principal
+git merge nombre-rama          # Fusionar rama
 ```
 
 ---
 
-## 📂 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
 MVP Web Claude/
 ├── public/
-│   └── assets/              # Imágenes y logos
-│       ├── logo.jpg
-│       ├── connie-1.jpg
-│       ├── connie-2.jpg
-│       ├── connie-hablando.jpg
-│       ├── connie-logo.jpg
-│       ├── red-sabiduria.png
-│       └── mercado-local.png
+│   └── assets/              # Imágenes y recursos
 ├── src/
 │   ├── components/          # Componentes React
-│   │   ├── Navbar.tsx
-│   │   ├── Hero.tsx
-│   │   ├── About.tsx
-│   │   ├── Modules.tsx
-│   │   ├── Connie.tsx
-│   │   ├── Architecture.tsx
-│   │   ├── Team.tsx
-│   │   └── Footer.tsx
-│   ├── constants/
-│   │   └── index.ts         # Datos del proyecto
+│   ├── constants/           # Configuración y datos
 │   ├── App.tsx
 │   ├── main.tsx
 │   └── index.css
@@ -198,84 +135,81 @@ MVP Web Claude/
 
 ---
 
-## 🎨 Personalización
+## Personalización
 
-### Cambiar Colores de los Módulos
+### Modificar Colores
 
-Edita el archivo `src/constants/index.ts`:
+Edita `src/constants/index.ts`:
 
 ```typescript
 export const MODULES = [
   {
-    // ...
-    color: "#3b82f6"  // Azul para Red de Sabiduría
+    color: "#3b82f6"  // Azul
   },
   {
-    // ...
-    color: "#ef4444"  // Rojo para Mercado Local
+    color: "#ef4444"  // Rojo
   }
 ];
 ```
 
-### Modificar Contenido
+### Cambiar Contenido
 
-Todo el contenido está en `src/constants/index.ts`:
-- Información del proyecto
-- Miembros del equipo
-- Descripción de módulos
-- Capacidades de Connie
+Todo el contenido textual está en `src/constants/index.ts`
 
 ### Editar Componentes
 
 Cada sección es un archivo en `src/components/`:
-- `Hero.tsx` - Sección principal
-- `Modules.tsx` - Tarjetas de módulos
-- `Connie.tsx` - Sección de IA Connie
-- etc.
+- Hero.tsx - Sección principal
+- Modules.tsx - Módulos MVP
+- Connie.tsx - Asistente IA
+- Team.tsx - Equipo
 
 ---
 
-## 🚨 Solución de Problemas
+## Solución de Problemas
 
-### Error: "Cannot find module"
+### Error de módulos no encontrados
+
 ```bash
 rm -rf node_modules package-lock.json
 npm install
 ```
 
-### El sitio no se actualiza
+### Cambios no se reflejan
+
+Reinicia el servidor de desarrollo:
 ```bash
-# Detener el servidor (Ctrl + C)
-# Limpiar cache y reiniciar
+# Ctrl + C para detener
 npm run dev
 ```
 
 ### Conflictos en Git
-```bash
-# Descartar cambios locales
-git reset --hard
 
-# Descargar última versión
-git pull
+```bash
+git reset --hard    # Descartar cambios locales
+git pull            # Descargar última versión
 ```
 
 ---
 
-## 📞 Contacto del Equipo DeltaWaves
+## Equipo de Desarrollo
 
-- **Martín Bundy** - Tech Lead
-- **Damián Valdés** - AI/ML Engineer
-- **Alejandro Polo** - Frontend Developer
-- **Nicole Ocque** - UX/UI Designer
-- **Prof. Yury Machado** - Tutora
+**Equipo DeltaWaves**
+
+- Martín Bundy - Tech Lead
+- Damián Valdés - AI/ML Engineer
+- Alejandro Polo - Frontend Developer
+- Nicole Ocque - UX/UI Designer
+- Prof. Yury Machado - Tutora
+
+**Institución:** Instituto Técnico Superior Especializado (ITSE)
+
+**Proyecto:** Hackathon MUPA 2025
 
 ---
 
-## 📄 Licencia
+## Licencia
 
 Proyecto académico - Hackathon MUPA 2025 - ITSE
+
 © 2025 Equipo DeltaWaves
-
----
-
-**¡Éxito con el proyecto! 🇵🇦✨**

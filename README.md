@@ -1,246 +1,178 @@
 # Conecta Panamá - MVP Web
 
-![Conecta Panamá Logo](public/assets/logo.jpg)
+Sitio web oficial del proyecto Conecta Panamá, una Super-App Nacional diseñada para transformar la educación y la economía local en Panamá.
 
-## 🌟 Descripción
+## Descripción
 
-**Conecta Panamá** es una Super-App Nacional diseñada para transformar la educación y la economía local en Panamá. Este proyecto web es el MVP (Producto Mínimo Viable) desarrollado para el Hackathon - Innovación y Tecnología al Servicio de Panamá.
+Conecta Panamá es una plataforma digital integral que conecta a los ciudadanos panameños con oportunidades educativas, información verificada y servicios esenciales. Este repositorio contiene el código del sitio web MVP desarrollado para el Hackathon - Innovación y Tecnología al Servicio de Panamá.
 
-Una plataforma digital integral que conecta a los ciudadanos panameños con oportunidades educativas, información verificada y servicios esenciales, promoviendo la inclusión digital y el desarrollo económico local.
+## Características Principales
 
-## ✨ Características Principales
-
-### 🎓 Red de Sabiduría
+### Red de Sabiduría
 - Microaprendizaje gamificado
 - Acceso offline a contenido educativo
 - Cursos cortos y prácticos
 - Contenido verificado y actualizado
 
-### 🛍️ Mercado Local
+### Mercado Local
 - Marketplace georreferenciado
 - Conexión de emprendedores y consumidores
 - Eventos locales y promociones
 - Impulso al comercio comunitario
 
-### 🤖 Asistente IA Connie
-- Asistente de inteligencia artificial cálida y empática
+### Asistente IA Connie
+- Asistente de inteligencia artificial
 - Recomendaciones personalizadas
 - Búsqueda inteligente de cursos y eventos
-- Soporte multilingüe y accesible
+- Interfaz conversacional accesible
 
-## 🚀 Stack Tecnológico
+## Stack Tecnológico
 
-- **React 18** - Biblioteca de interfaz de usuario
-- **TypeScript** - Tipado estático para JavaScript
-- **Vite** - Build tool ultrarrápido
-- **TailwindCSS** - Framework de estilos utility-first
-- **Framer Motion** - Animaciones fluidas y profesionales
-- **Lucide Icons** - Iconos modernos y consistentes
-- **React Router** - Navegación (preparada para expansión)
+- React 18
+- TypeScript
+- Vite
+- TailwindCSS
+- Framer Motion
+- Lucide Icons
 
-## 📋 Requisitos Previos
+## Requisitos Previos
 
-- **Node.js** versión 18 o superior
-- **npm** versión 9 o superior
-- Navegador web moderno (Chrome, Firefox, Safari, Edge)
+- Node.js versión 18 o superior
+- npm versión 9 o superior
+- Navegador web moderno
 
-## 🛠️ Instalación
+## Instalación
 
-Sigue estos pasos para configurar el proyecto en tu máquina local:
-
-### 1. Clonar o descargar el proyecto
+Clona el repositorio e instala las dependencias:
 
 ```bash
-# Si estás en la carpeta "MVP Web Claude"
-cd "C:\Users\mbund\Escritorio\Conecta Panama\MVP Web Claude"
-```
-
-### 2. Instalar dependencias
-
-```bash
+git clone https://github.com/EiTinchoZ/conecta-panama-mvp-web.git
+cd conecta-panama-mvp-web
 npm install
 ```
 
-Este comando instalará todas las dependencias necesarias definidas en `package.json`.
-
-## 🚀 Ejecución en Desarrollo
-
-Para ejecutar el proyecto en modo desarrollo:
+## Ejecución en Desarrollo
 
 ```bash
 npm run dev
 ```
 
-El sitio estará disponible en: **http://localhost:5173**
+El sitio estará disponible en http://localhost:5173
 
-El servidor de desarrollo incluye:
-- ✅ Hot Module Replacement (HMR) - Recarga instantánea
-- ✅ Fast Refresh - Preserva el estado de los componentes
-- ✅ Mensajes de error descriptivos
-
-## 🏗️ Compilación para Producción
-
-Para crear una versión optimizada para producción:
+## Compilación para Producción
 
 ```bash
 npm run build
 ```
 
-Este comando:
-- Compila y optimiza el código TypeScript
-- Minimiza CSS y JavaScript
-- Optimiza imágenes y assets
-- Genera un build listo para producción en la carpeta `dist/`
+Los archivos optimizados se generarán en la carpeta `dist/`
 
-### Vista previa del build
-
-Para previsualizar el build de producción localmente:
+## Vista Previa del Build
 
 ```bash
 npm run preview
 ```
 
-## 🌐 Despliegue en Vercel
+## Despliegue
 
-### Opción 1: Despliegue mediante CLI
+### Vercel
 
-1. Instalar Vercel CLI globalmente:
+1. Instalar Vercel CLI:
 ```bash
 npm install -g vercel
 ```
 
-2. Ejecutar el comando de despliegue:
+2. Desplegar:
 ```bash
 vercel
 ```
 
-3. Seguir las instrucciones en pantalla para vincular el proyecto.
+### GitHub Pages / Netlify
 
-### Opción 2: Despliegue mediante Git
+El proyecto está configurado para ser desplegado en cualquier plataforma que soporte sitios estáticos.
 
-1. Sube el proyecto a GitHub:
-```bash
-git init
-git add .
-git commit -m "Initial commit - Conecta Panamá MVP"
-git branch -M main
-git remote add origin [tu-repositorio-github]
-git push -u origin main
-```
-
-2. Visita [vercel.com](https://vercel.com)
-3. Haz clic en "New Project"
-4. Importa tu repositorio de GitHub
-5. Vercel detectará automáticamente la configuración de Vite
-6. Haz clic en "Deploy"
-
-### Configuración de Vercel (automática)
-
-Vercel detectará automáticamente:
-- **Build Command:** `npm run build`
-- **Output Directory:** `dist`
-- **Install Command:** `npm install`
-
-## 📁 Estructura del Proyecto
+## Estructura del Proyecto
 
 ```
-MVP Web Claude/
+conecta-panama-mvp-web/
 ├── public/
-│   └── assets/
-│       └── logo.jpg          # Logo de Conecta Panamá
+│   └── assets/         # Recursos estáticos
 ├── src/
-│   ├── components/           # Componentes React
-│   │   ├── Navbar.tsx       # Barra de navegación
-│   │   ├── Hero.tsx         # Sección principal (hero)
-│   │   ├── About.tsx        # Sobre el proyecto
-│   │   ├── Modules.tsx      # Módulos MVP
-│   │   ├── Connie.tsx       # IA Connie
-│   │   ├── Architecture.tsx # Arquitectura técnica
-│   │   ├── Team.tsx         # Equipo DeltaWaves
-│   │   └── Footer.tsx       # Pie de página
-│   ├── constants/
-│   │   └── index.ts         # Constantes del proyecto
-│   ├── App.tsx              # Componente principal
-│   ├── main.tsx             # Punto de entrada
-│   └── index.css            # Estilos globales
-├── index.html               # HTML principal
-├── package.json             # Dependencias y scripts
-├── tailwind.config.js       # Configuración de Tailwind
-├── tsconfig.json            # Configuración de TypeScript
-├── vite.config.ts           # Configuración de Vite
-└── README.md                # Este archivo
+│   ├── components/     # Componentes React
+│   ├── constants/      # Constantes y configuración
+│   ├── App.tsx
+│   ├── main.tsx
+│   └── index.css
+├── index.html
+├── package.json
+├── tailwind.config.js
+├── tsconfig.json
+└── vite.config.ts
 ```
 
-## 🎨 Paleta de Colores
+## Paleta de Colores
 
-- **Primario:** `#00b7c2` (Turquesa vibrante)
-- **Secundario:** `#ffffff` (Blanco)
-- **Acento:** `#4ade80` (Verde claro)
-- **Texto:** Escala de grises
+- Primario: #00b7c2
+- Secundario: #ffffff
+- Azul (Red de Sabiduría): #3b82f6
+- Rojo (Mercado Local): #ef4444
+- Acento: #4ade80
 
-## 👥 Equipo DeltaWaves
+## Equipo de Desarrollo
 
-- **Martín Bundy** - Tech Lead & Full Stack Developer
-- **Damián Valdés** - AI/ML Engineer
-- **Alejandro Polo** - Frontend Developer
-- **Nicole Ocque** - UX/UI Designer & Researcher
-- **Prof. Yury Machado** - Tutora del Proyecto
+**Equipo DeltaWaves**
 
-## 🏛️ Institución
+- Martín Bundy - Tech Lead & Full Stack Developer
+- Damián Valdés - AI/ML Engineer
+- Alejandro Polo - Frontend Developer
+- Nicole Ocque - UX/UI Designer & Researcher
+- Prof. Yury Machado - Tutora del Proyecto
 
-**Instituto Técnico Superior Especializado (ITSE)**
+## Institución
+
+Instituto Técnico Superior Especializado (ITSE)
 Técnico Superior en Inteligencia Artificial y Big Data
 
-## 🎯 Objetivos de Desarrollo Sostenible (ODS)
+## Objetivos de Desarrollo Sostenible
 
-Conecta Panamá contribuye a los siguientes ODS de las Naciones Unidas:
+Conecta Panamá contribuye a los ODS de las Naciones Unidas:
 
-- 🎓 **ODS 4:** Educación de Calidad
-- 💼 **ODS 8:** Trabajo Decente y Crecimiento Económico
-- 🏗️ **ODS 9:** Industria, Innovación e Infraestructura
-- ⚖️ **ODS 10:** Reducción de las Desigualdades
+- ODS 4: Educación de Calidad
+- ODS 8: Trabajo Decente y Crecimiento Económico
+- ODS 9: Industria, Innovación e Infraestructura
+- ODS 10: Reducción de las Desigualdades
 
-## 📱 Características Técnicas
+## Características Técnicas
 
-- ✅ Diseño **responsive** (móvil, tablet, desktop)
-- ✅ Accesibilidad **WCAG 2.1 AA**
-- ✅ Animaciones suaves con **Framer Motion**
-- ✅ Optimización de rendimiento
-- ✅ SEO optimizado
-- ✅ Progressive Web App (PWA) ready
+- Diseño responsive (móvil, tablet, desktop)
+- Accesibilidad WCAG 2.1 AA
+- Animaciones fluidas
+- Optimización de rendimiento
+- SEO optimizado
+- PWA ready
 
-## 🐛 Solución de Problemas
+## Solución de Problemas
 
-### Error: "Cannot find module"
+### Error de módulos
 ```bash
-# Limpia node_modules y reinstala
 rm -rf node_modules package-lock.json
 npm install
 ```
 
-### Error de compilación de TailwindCSS
-```bash
-# Verifica que el archivo tailwind.config.js esté presente
-# Asegúrate de que index.css tenga las directivas @tailwind
-```
+### Error de compilación
+Verifica que todos los archivos de configuración estén presentes y correctamente formateados.
 
-### Puerto 5173 en uso
+### Puerto en uso
 ```bash
-# Vite asignará automáticamente otro puerto
-# O especifica uno manualmente:
 npm run dev -- --port 3000
 ```
 
-## 📄 Licencia
+## Licencia
 
-Este proyecto fue desarrollado como parte del Hackathon - Innovación y Tecnología al Servicio de Panamá, Octubre 2025.
+Proyecto académico desarrollado para el Hackathon - Innovación y Tecnología al Servicio de Panamá, Octubre 2025.
 
 © 2025 Conecta Panamá - Equipo DeltaWaves - ITSE
 
-## 🤝 Contribuciones
+## Contacto
 
-Este es un proyecto académico del Hackathon MUPA 2025. Para consultas o colaboraciones, contacta al equipo DeltaWaves a través del ITSE.
-
----
-
-**Hecho con ❤️ por el equipo DeltaWaves para el futuro digital de Panamá** 🇵🇦
+Para consultas o colaboraciones sobre este proyecto, contacta al equipo DeltaWaves a través del Instituto Técnico Superior Especializado (ITSE).
